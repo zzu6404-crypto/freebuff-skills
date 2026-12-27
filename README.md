@@ -1,2 +1,60 @@
-# freebuff-skills
-Alle 35 Skills aus dem Freebuff-Konto — jeder Skill als eigene SKILL.md mit seinen Ressourcen.
+# Freebuff Skills
+
+Alle 35 Skills aus dem Freebuff-Konto. Jeder Skill hat einen eigenen Ordner mit einer `SKILL.md` und allen Dateien, die dazugehören.
+
+## Aufbau
+
+```
+skills/
+  <skill-name>/
+    SKILL.md          # Name, Beschreibung und die vollständigen Anweisungen
+    ...               # Skripte, Vorlagen und Referenzen des Skills
+```
+
+Jede `SKILL.md` beginnt mit einem kurzen Kopf (Name und Beschreibung) und enthält danach die vollständigen Anweisungen. Die Ressourcen eines Skills liegen mit ihren ursprünglichen Pfaden im selben Ordner, zum Beispiel `skills/unslop/references/signs.md`.
+
+## Skills
+
+| Skill | Beschreibung |
+|---|---|
+| [3d-reels](skills/3d-reels/SKILL.md) | Gilt, wenn ein Reel/Video mit 3D-Animation komplett aus Code entstehen soll (kein Blender, kein Stock, kein Videomodell): elf fertige Stile von Exploded View über PS1-Low-Poly und Voxel bis Kurzgesagt-Weltraum, lokal als 1080x1920-MP4 gerendert — inklusive der Umgebungsgriffe, die in dieser Linux-Umgebung wirklich nötig sind. |
+| [app-replica](skills/app-replica/SKILL.md) | Eine App-Funktion sauber nachbauen statt blind kopieren: Recon-Map, Architektur, Design-Tokens, Build, Test, Parity-Score, Rebranding und Launch in elf Schritten. Gilt bei „App nachbauen", „so wie X, aber für mich", „Abo ersetzen". |
+| [bau-brief](skills/bau-brief/SKILL.md) | Vor dem Bauen fragen statt drauflos bauen: 10 bis 15 gezielte Fragen in 2 bis 3 Runden, dann ein kurzer Brief zum Abnicken mit Vorlage, erst danach Code. Gilt bei „baue mir eine App/ein Spiel/eine Seite", bei vagen Ein-Satz-Wünschen und immer, wenn etwas nach dem ersten Versuch daneben war. |
+| [blender-3d](skills/blender-3d/SKILL.md) | 3D mit Blender auf Kommando: Modell, Material, Licht, Animation und Export über bpy-Skripte im Hintergrund. Nutzt die Rollenlogik des 94-Skill-Pakets blender-skills, ohne dessen MCP-Brücke. |
+| [city-3d](skills/city-3d/SKILL.md) | Echte Stadt im Browser/Spiel: amtliches LoD2-Gebäudemodell (CityGML) und Luftbild DOP20 laden, Häuser mit echten Grundrissen, Höhen, Dachformen und Dachfarben bauen, an OSM-Straßen ausrichten. Für „Stadt 1:1 nachbauen", „echte Häuser", „Haus für Haus wie im echten Ort". |
+| [code-review](skills/code-review/SKILL.md) | Code prüfen vor dem Mergen oder Ausliefern: erst ein Programm laufen lassen, das Geheimnisse, eval, SQL-Zusammbau, XSS, verschluckte Fehler und abgeschaltete Tests mit Datei und Zeile findet, dann die zweite Runde über Absicht, Randfälle und Fehlerwege — mit Urteil. Grundlage ist Anthropics offizielles code-review-Skill (Apache-2.0). Gilt bei „prüf das", „ist das sicher", „vor dem Mergen". |
+| [console-port](skills/console-port/SKILL.md) | PlayStation-2-Spiel auf PC portieren: PS2Recomp übersetzt den Maschinencode in C++, die elfteilige Skill-Sammlung console-skill führt durch Reverse Engineering, Backend, Grafik, Sound, Controller und Mods. Gilt bei „PS2-Spiel nachbauen/portieren". |
+| [dokumente](skills/dokumente/SKILL.md) | Word-, Excel-, PowerPoint- und PDF-Dateien wirklich auslesen statt raten: ein Programm nennt Struktur (Absätze, Blätter, Folien) und Text, ohne Zusatzpakete für Word/Excel/PowerPoint. Gilt immer, wenn der Nutzer Dokumente in den Chat legt. |
+| [einfach-machen](skills/einfach-machen/SKILL.md) | Gilt immer: routinehafte, umkehrbare Schritte ohne Rückfrage ausführen — Skills herunterladen und einrichten, Dateien anlegen, bauen, prüfen, nachschlagen. Nicht im Chat fragen, sondern tun und danach berichten. Rückfrage nur bei Geld, Veröffentlichen, Löschen, Versenden, Zugangsdaten. |
+| [game-studio](skills/game-studio/SKILL.md) | Ein spielbares Spiel aus einer Idee bauen: Brief statt Blindstart, erster Build im Browser, im Headless-Browser prüfen, dann Feature für Feature wachsen lassen. Arbeitsteilung nach dem Modell von Claude-Code-Game-Studios. |
+| [game-visuals](skills/game-visuals/SKILL.md) | Turns everyday requests for a game's look into lighting, materials, particles and rendering choices. Use for wet streets, neon glow, sparkles, cinematic atmosphere or "make it look real". |
+| [gedaechtnis](skills/gedaechtnis/SKILL.md) | Gedächtnis über Chats hinweg, als Ersatz für claude-mem: bei Chatbeginn die Notizen lesen, am Ende einer Sitzung fortschreiben. Enthält memory.md mit dem, was über den Nutzer und seine Projekte bekannt ist. |
+| [github-projektseite](skills/github-projektseite/SKILL.md) | Immer wenn ein Projekt auf GitHub veröffentlicht wird (App, APK, Webseite): Startseite im Stil großer Projekte bauen — Banner, echte Screenshots, Video, Download NUR unter Releases. Gilt bei „auf GitHub stellen", „Projekt auf GitHub", „Release mit APK". |
+| [gsap-motion](skills/gsap-motion/SKILL.md) | Bewegung mit GSAP statt CSS-Gefummel: erzeugt eine Demoseite, an der sich Dauer, Versatz, Weg und Ease live drehen lassen, und hält die Regeln für Bewegung fest, die nicht nach Vorlage aussieht. Gilt bei Animationen, Scroll-Effekten, Einblenden, Spielgefühl im Browser und „das wirkt steif". |
+| [guizang-game-skill](skills/guizang-game-skill/SKILL.md) | Build a polished browser 3D game with three.js/WebGL: staged workflow, debug hooks, pitfalls checklist, single-HTML packaging. Source: op7418/guizang-game-skill (AGPL-3.0). |
+| [huashu-art-motion](skills/huashu-art-motion/SKILL.md) | 艺术与视频动画：拆解复刻动画；36种既有实做风格＋16种可迁移研究配方；9种解说动画语法，8种可按口播参数渲片段；含口播整片参考代码及框景检查；人用AI生帧；可选已有录音、系统声音与语音复刻，按需配置。 |
+| [hyperframes](skills/hyperframes/SKILL.md) | HTML wird Video: mit HyperFrames (heygen-com/hyperframes, Apache-2.0) Motion-Graphics, Reels, Titel, Captions und Overlays bauen und zu MP4 rendern. Zuerst lesen, wenn ein Video nicht aus vorgerenderten Szenen, sondern aus animiertem HTML entstehen soll. |
+| [lemo-opuscar](skills/lemo-opuscar/SKILL.md) | Kurzfilm komplett in Code: 99 Filmstile (Aquarell, Ukiyo-e, Blueprint, Swiss Motion, Daten-Story, Papiermodell, Screencast …) aus der Lemo-Opuscar-Bibliothek wählen und den Film Bild für Bild rendern lassen — mit eigener Stimme, Musik und Schnitt, ohne Videomodell und ohne Stockmaterial. Gilt bei "mach ein Video/einen Clip/eine Animation im Stil X", bei Erklärvideos und bei eigenen Stilvarianten. |
+| [nacht-betrieb](skills/nacht-betrieb/SKILL.md) | Unbeaufsichtigt arbeiten mit verdientem Vertrauen: Aufgaben als Tickets, ein Programm führt das Vertrauenskonto pro Aufgabentyp (20 Läufe und 95 Prozent Trefferquote für Alleinbetrieb), frische Prüfkopie testet, ein Befehl entscheidet fertig. Gilt bei „über Nacht allein weiterarbeiten", „ich geh weg, mach das fertig". |
+| [obliteratus](skills/obliteratus/SKILL.md) | OBLITERATUS installieren und anwenden: Refusal-Richtungen in offenen HuggingFace-Modellen messen und aus den Gewichten projizieren (SUMMON→PROBE→DISTILL→EXCISE→VERIFY→REBIRTH), inkl. geprüfter Befehle, Speicherregeln, Gate-Fallstricke und Container-Wrapper. |
+| [profi-vier-fragen](skills/profi-vier-fragen/SKILL.md) | Gilt immer, vor jeder Aufgabe: erst vier Profi-Fragen beantworten (was ein echter Fachmann zusätzlich täte, welches Rohmaterial, welche Methoden und Werkzeuge, woran man ein richtiges Ergebnis erkennt), dann die Aufgabe in dieser Sprache neu stellen und erst dann arbeiten. |
+| [reverse-engineer-anything](skills/reverse-engineer-anything/SKILL.md) | Shipped-Software untersuchen, deren Quelltext fehlt: Binaries, .NET/Java, APK, Electron/ASAR, Firmware, Installer, pcap/HAR — statisch zuerst, jede Aussage mit Beleg, nur mit Freigabe. Passt bei „wie funktioniert diese App/ein Binary", „welche Bibliotheken stecken drin", „zwei Versionen vergleichen". Nicht für normalen Quellcode. |
+| [skill-dispatch](skills/skill-dispatch/SKILL.md) | Gilt bei jeder Nachricht: ordnet die Nachricht in einer festen Tabelle einem der installierten Skills zu und verlangt, dass ich ihn wirklich lese und anwende — auch bei Fragen über Skills, Verhalten oder „einfachen Fragen". Kein Treffer heißt skill-finder benutzen, nicht improvisieren. |
+| [skill-finder](skills/skill-finder/SKILL.md) | Wenn eine Aufgabe ansteht und kein installierter Skill passt: mit echtem Suchprogramm GitHub nach Skills durchsuchen, SKILL.md wirklich prüfen und den besten als Konto-Skill einrichten. Auch bei „gibt es dafür einen Skill?" oder „FIND". |
+| [skills-zuerst](skills/skills-zuerst/SKILL.md) | Pflicht bei jeder Nachricht des Nutzers: erst die Nachricht lesen, dann alle vorhandenen Skills durchsehen und passende wirklich benutzen. GitHub-Links immer wirklich als Konto-Skill einrichten — niemals „schon installiert" behaupten, ohne die Skill-Liste geprüft zu haben. |
+| [spiel-bauen](skills/spiel-bauen/SKILL.md) | Ein Spiel so bauen, dass es kein Tech-Demo wird: erst ein spielbarer Testraum mit Reglern erzeugen (Sprung, Schwerkraft, Tempo live drehbar plus Debug-Anzeige), der Nutzer spielt, Feedback wörtlich notieren, justieren, erst dann die nächste Mechanik. |
+| [spiel-gefuehl](skills/spiel-gefuehl/SKILL.md) | Spielgefühl reparieren, wenn etwas schwammig, träge, kraftlos oder billig wirkt: erst ein Scan-Programm über den Spielordner laufen lassen, das fehlende Handgriffe mit Datei und Zeile findet, dann in fester Reihenfolge reparieren (Kontrolle vor Politur), mit Startwerten für Coyote-Time, Sprung-Puffer, Hit-Stop, Shake und Tonhöhe. |
+| [threejs-materials-lighting](skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping; fixes black or washed-out meshes and EffectComposer darkening. |
+| [threejs-scene-setup](skills/threejs-scene-setup/SKILL.md) | Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. |
+| [unlazy](skills/unlazy/SKILL.md) | Anti-Faulheit für Agenten: erst einen Abnahme-Ledger (GATES.md) mit prüfbaren Checks schreiben, dann mit der Depth-Tree-Methode tief zerlegen, genehmigte Checks laufen lassen und Belege vor dem Abschlussbericht neu verifizieren. Gilt bei langen oder mehrteiligen Aufgaben, halbfertig zurückgekommener Arbeit, Audit/Build, parallelen Teilaufgaben und Triggern wie /unlazy, "tree 5", "gates", "nicht aufhören bis fertig". |
+| [unslop](skills/unslop/SKILL.md) | Macht aus vibecodiertem, KI-aussehendem UI eine gestaltete Oberfläche: findet zuerst den Slop (lila Verläufe, Glows, Emoji-Labels, Schreibtisch-Copy), setzt dann eine Richtung aus dem Produkt und repariert den Screen Durchgang für Durchgang — Abstand, Farbe, Icons, Copy, Typo, Layout, Details, Visuals, Motion. Plus Story-Video: ein Screen, der sich in ~10 s selbst entsloppt. Für React, Tailwind, HTML/CSS, Dashboards, Apps, Landingpages, auch live per URL. |
+| [ux-audit](skills/ux-audit/SKILL.md) | Heuristische UX-Prüfung eines Screenshot-Ablaufs (Nielsen, WCAG, Fitts, Hick, Fogg u. a.) mit Schweregrad-Findings, Belegregeln, Berichtsvorlage und Markierungs-Skript. Quelle: EliaAlberti/ux-audit-skill (MIT), für diese Umgebung gekürzt. |
+| [video-schnell](skills/video-schnell/SKILL.md) | Gilt immer, wenn ein Video entstehen soll: der schnellste Weg von der Idee zum fertigen 720p-MP4 — feste Choreografie, gemessene Zeiten, keine Rückfragen, kein Storyboard-Loop. |
+| [videos-app](skills/videos-app/SKILL.md) | Immer wenn der Nutzer ein Video will: bauen, in die private Video-App hochladen und dort prüfen. |
+| [web-game-playtest](skills/web-game-playtest/SKILL.md) | Playtests a browser game through real inputs and verifies the result with screenshots, game state and browser errors. Use for a playable web build, a canvas smoke test or an automated game replay in Playwright. |
+
+## Herkunft und Lizenzen
+
+Einige Skills basieren auf fremden Quellen oder enthalten fremde Dateien. Quelle, Lizenz und Anpassungen stehen in der jeweiligen `SKILL.md` und bei Bedarf in den mitgelieferten Lizenzdateien. Diese Angaben gehören zu den Skills und müssen beim Weitergeben erhalten bleiben.
+
+**Hinweis zu `videos-app`:** Die `SKILL.md` nennt die Dateien `worker.js`, `app.js`, `app.css` und `build_site.py`. Diese sind im Konto-Skill nicht als Ressourcen gespeichert und fehlen daher hier.
