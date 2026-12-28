@@ -1,0 +1,32 @@
+name: Import new skills
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-new-skills.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download and verify archive
+        run: |
+          set -euo pipefail
+          curl -fsSL -A "Mozilla/5.0" -o /tmp/new-skills.tar.gz "https://tmpfiles.org/dl/1798454253.a3a110ab350954c0/wiAw84YALQss/new-skills-upload.tar.gz"
+          echo "d4ffe30e3f184d8bc81e79b3baf9025787bb56f33fd87182cb19d14a68109473  /tmp/new-skills.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/new-skills.tar.gz -C .
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md skills
+          git commit -m "Add 8 new skills and update README"
+          git push
